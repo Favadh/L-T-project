@@ -18,3 +18,9 @@ python train_model.py
 python app.py
 ```
 Then open `http://127.0.0.1:5000` in your browser.
+
+## Deploy on Vercel
+This repo includes `vercel.json` and the pre-trained `model/car_segmentation_bundle.joblib` bundle:
+1. Push the project to GitHub.
+2. Import the repository in [vercel.com](https://vercel.com) (Framework Preset: **Other**, Root Directory: `./`) and click **Deploy**.
+
